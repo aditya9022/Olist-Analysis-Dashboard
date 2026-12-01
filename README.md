@@ -86,7 +86,7 @@ MySQL was used to explore and analyze the Olist e-commerce dataset through:
 
 ## Dashboard Snapshot
 
-
+![Dashboard Preview](https://github.com/aditya9022/Olist-Analysis-Dashoard/blob/main/Snapshot%20of%20Olist%20Store%20Dashboard.png)
 
 ---
 
