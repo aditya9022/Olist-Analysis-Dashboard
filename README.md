@@ -1,4 +1,4 @@
-# Olist-Analysis-Dashoard
+# Olist-Analysis-Dashboard
 # 🛒 Olist E-Commerce Store Analysis | Data Analytics Project
 
 ## 📌 Project Overview
